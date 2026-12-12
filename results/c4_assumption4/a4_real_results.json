@@ -1,0 +1,303 @@
+{
+  "real": {
+    "a4a_redundancy": {
+      "z0_from_even": {
+        "acc": 0.7888333333333334,
+        "chance": 0.1,
+        "mi_lb": 1.5042135979405096,
+        "n": 20000
+      },
+      "z0_from_odd": {
+        "acc": 0.7808333333333334,
+        "chance": 0.1,
+        "mi_lb": 1.497928957138857,
+        "n": 20000
+      },
+      "chance": 0.1
+    },
+    "a4b_conditional_independence": {
+      "by_separation": [
+        {
+          "separation": 1,
+          "marginal_MI": 0.32476018868231216,
+          "conditional_MI": 0.07027144326978714,
+          "frac_explained_by_z0": 0.7836205122465665,
+          "n_pairs": 7,
+          "n_samples": 140000
+        },
+        {
+          "separation": 4,
+          "marginal_MI": 0.22211470221833096,
+          "conditional_MI": 0.029242706951754984,
+          "frac_explained_by_z0": 0.8683441183330114,
+          "n_pairs": 4,
+          "n_samples": 80000
+        },
+        {
+          "separation": 7,
+          "marginal_MI": 0.19362410071567115,
+          "conditional_MI": 0.0315094020903485,
+          "frac_explained_by_z0": 0.8372650823224804,
+          "n_pairs": 1,
+          "n_samples": 20000
+        }
+      ]
+    }
+  },
+  "shuffled": {
+    "a4a_redundancy": {
+      "z0_from_even": {
+        "acc": 0.5511666666666667,
+        "chance": 0.1,
+        "mi_lb": 0.3986310524362464,
+        "n": 20000
+      },
+      "z0_from_odd": {
+        "acc": 0.5591666666666667,
+        "chance": 0.1,
+        "mi_lb": 0.3926919614413764,
+        "n": 20000
+      },
+      "chance": 0.1
+    },
+    "a4b_conditional_independence": {
+      "by_separation": [
+        {
+          "separation": 1,
+          "marginal_MI": -8.438227707685542e-06,
+          "conditional_MI": 0.0028567774869798857,
+          "frac_explained_by_z0": NaN,
+          "n_pairs": 7,
+          "n_samples": 140000
+        },
+        {
+          "separation": 4,
+          "marginal_MI": 8.600162873850792e-06,
+          "conditional_MI": 0.002932028659408185,
+          "frac_explained_by_z0": NaN,
+          "n_pairs": 4,
+          "n_samples": 80000
+        },
+        {
+          "separation": 7,
+          "marginal_MI": -0.0004867546032825132,
+          "conditional_MI": 0.00828691073654731,
+          "frac_explained_by_z0": NaN,
+          "n_pairs": 1,
+          "n_samples": 20000
+        }
+      ]
+    }
+  },
+  "meta": {
+    "M": 20000,
+    "S": 8,
+    "min_tokens": 32,
+    "K0": 10,
+    "K1": 10,
+    "max_features": 5000,
+    "max_docs": 20000,
+    "pool_pairs": true,
+    "seed": 0
+  },
+  "bootstrap": {
+    "real": {
+      "redundancy": {
+        "even": {
+          "mean": 0.7859643818546755,
+          "lo": 0.7785755125993425,
+          "hi": 0.7926888044478155
+        },
+        "odd": {
+          "mean": 0.778422328743378,
+          "lo": 0.7704951378444563,
+          "hi": 0.7860574404195848
+        }
+      },
+      "by_separation": [
+        {
+          "separation": 1,
+          "marginal_MI": {
+            "mean": 0.3252083453284713,
+            "lo": 0.31906875353531583,
+            "hi": 0.3320678816304374
+          },
+          "conditional_MI": {
+            "mean": 0.07323902444952653,
+            "lo": 0.07075962856782146,
+            "hi": 0.07607489423534652
+          }
+        },
+        {
+          "separation": 4,
+          "marginal_MI": {
+            "mean": 0.2225737742447523,
+            "lo": 0.2168880804432383,
+            "hi": 0.22791441206153037
+          },
+          "conditional_MI": {
+            "mean": 0.03447129915221235,
+            "lo": 0.0324449345675159,
+            "hi": 0.03703787704731498
+          }
+        },
+        {
+          "separation": 7,
+          "marginal_MI": {
+            "mean": 0.19576497348116967,
+            "lo": 0.18634899035133912,
+            "hi": 0.20455876687975227
+          },
+          "conditional_MI": {
+            "mean": 0.04981739876778755,
+            "lo": 0.044937247622571314,
+            "hi": 0.05458322884138084
+          }
+        }
+      ]
+    },
+    "shuffled": {
+      "redundancy": {
+        "even": {
+          "mean": 0.5533060183585888,
+          "lo": 0.5437638850216533,
+          "hi": 0.5661438773222807
+        },
+        "odd": {
+          "mean": 0.5542110331921019,
+          "lo": 0.5471408672126373,
+          "hi": 0.5620081358894774
+        }
+      },
+      "by_separation": [
+        {
+          "separation": 1,
+          "marginal_MI": {
+            "mean": 0.0002852579161256985,
+            "lo": 0.00015386256926828157,
+            "hi": 0.0004685778717789302
+          },
+          "conditional_MI": {
+            "mean": 0.005811007843812153,
+            "lo": 0.005162463460670381,
+            "hi": 0.006379025690179981
+          }
+        },
+        {
+          "separation": 4,
+          "marginal_MI": {
+            "mean": 0.0005206987433951382,
+            "lo": 0.00025218523042745965,
+            "hi": 0.0007981053861974896
+          },
+          "conditional_MI": {
+            "mean": 0.00821605329908561,
+            "lo": 0.007264057642576458,
+            "hi": 0.009189962776786933
+          }
+        },
+        {
+          "separation": 7,
+          "marginal_MI": {
+            "mean": 0.0015242292532046718,
+            "lo": 0.0005641745230241746,
+            "hi": 0.002550210952038135
+          },
+          "conditional_MI": {
+            "mean": 0.025626095196314865,
+            "lo": 0.022784679473789905,
+            "hi": 0.02860012574337087
+          }
+        }
+      ]
+    },
+    "n_boot": 200,
+    "n_boot_probe": 60
+  },
+  "grid": [
+    {
+      "K0": 10,
+      "K1": 10,
+      "S": 6,
+      "M": 20000,
+      "far_sep": 5,
+      "real_far_marginal_MI": 0.25638038269068186,
+      "real_far_frac_explained": 0.8474077649323766,
+      "shuffled_far_marginal_MI": 0.000775063512439722,
+      "real_redundancy_even": 0.7868333333333334,
+      "shuffled_redundancy_even": 0.5346666666666666
+    },
+    {
+      "K0": 10,
+      "K1": 10,
+      "S": 8,
+      "M": 20000,
+      "far_sep": 7,
+      "real_far_marginal_MI": 0.19362410071567115,
+      "real_far_frac_explained": 0.8372650823224804,
+      "shuffled_far_marginal_MI": -0.0004867546032825132,
+      "real_redundancy_even": 0.7888333333333334,
+      "shuffled_redundancy_even": 0.5511666666666667
+    },
+    {
+      "K0": 10,
+      "K1": 10,
+      "S": 12,
+      "M": 20000,
+      "far_sep": 11,
+      "real_far_marginal_MI": 0.13582795979007978,
+      "real_far_frac_explained": 0.8228147733845119,
+      "shuffled_far_marginal_MI": -0.0004644153277648666,
+      "real_redundancy_even": 0.7975,
+      "shuffled_redundancy_even": 0.6061666666666666
+    },
+    {
+      "K0": 10,
+      "K1": 20,
+      "S": 8,
+      "M": 20000,
+      "far_sep": 7,
+      "real_far_marginal_MI": 0.23971357162414497,
+      "real_far_frac_explained": 0.6867521477635623,
+      "shuffled_far_marginal_MI": -0.0007509833071237537,
+      "real_redundancy_even": 0.7888333333333334,
+      "shuffled_redundancy_even": 0.5511666666666667
+    },
+    {
+      "K0": 10,
+      "K1": 50,
+      "S": 8,
+      "M": 20000,
+      "far_sep": 7,
+      "real_far_marginal_MI": 0.31744858811906695,
+      "real_far_frac_explained": 0.00827350798558246,
+      "shuffled_far_marginal_MI": 0.009581795797373616,
+      "real_redundancy_even": 0.7888333333333334,
+      "shuffled_redundancy_even": 0.5511666666666667
+    },
+    {
+      "K0": 20,
+      "K1": 10,
+      "S": 8,
+      "M": 20000,
+      "far_sep": 7,
+      "real_far_marginal_MI": 0.19362410071567115,
+      "real_far_frac_explained": 0.8474963953830325,
+      "shuffled_far_marginal_MI": -0.0004867546032825132,
+      "real_redundancy_even": 0.7591666666666667,
+      "shuffled_redundancy_even": 0.5411666666666667
+    },
+    {
+      "K0": 50,
+      "K1": 10,
+      "S": 8,
+      "M": 20000,
+      "far_sep": 7,
+      "real_far_marginal_MI": 0.19362410071567115,
+      "real_far_frac_explained": 0.6782773036657112,
+      "shuffled_far_marginal_MI": -0.0004867546032825132,
+      "real_redundancy_even": 0.6881666666666667,
+      "shuffled_redundancy_even": 0.5256666666666666
+    }
+  ]
+}

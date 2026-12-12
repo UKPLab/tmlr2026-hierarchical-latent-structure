@@ -1,0 +1,20 @@
+M=20000 docs, S=8, K0=10, K1=10
+  [REAL] A4a redundancy: z0 from EVEN acc=0.789, from ODD acc=0.781 (chance 0.100)
+  [REAL] A4b sep= 1: marginal MI=0.3248  conditional=0.0703  frac explained by z0=0.784
+  [REAL] A4b sep= 4: marginal MI=0.2221  conditional=0.0292  frac explained by z0=0.868
+  [REAL] A4b sep= 7: marginal MI=0.1936  conditional=0.0315  frac explained by z0=0.837
+  [SHUFFLED (null)] A4a redundancy: z0 from EVEN acc=0.551, from ODD acc=0.559 (chance 0.100)
+  [SHUFFLED (null)] A4b sep= 1: marginal MI=-0.0000  conditional=0.0029  frac explained by z0=nan
+  [SHUFFLED (null)] A4b sep= 4: marginal MI=0.0000  conditional=0.0029  frac explained by z0=nan
+  [SHUFFLED (null)] A4b sep= 7: marginal MI=-0.0005  conditional=0.0083  frac explained by z0=nan
+Bootstrapping (200 resamples) ...
+Running robustness grid ...
+  K0=10 K1=10 S= 6: real far-marg=0.256 shuf=0.001 frac=0.847
+  K0=10 K1=10 S= 8: real far-marg=0.194 shuf=-0.000 frac=0.837
+  K0=10 K1=10 S=12: real far-marg=0.136 shuf=-0.000 frac=0.823
+  K0=10 K1=20 S= 8: real far-marg=0.240 shuf=-0.001 frac=0.687
+  K0=10 K1=50 S= 8: real far-marg=0.317 shuf=0.010 frac=0.008
+  K0=20 K1=10 S= 8: real far-marg=0.194 shuf=-0.000 frac=0.847
+  K0=50 K1=10 S= 8: real far-marg=0.194 shuf=-0.000 frac=0.678
+Wrote a4_real_results.json
+Wrote a4_result.svg

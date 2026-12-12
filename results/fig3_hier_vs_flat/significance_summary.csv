@@ -1,0 +1,13 @@
+metric_key,window,metric_label,direction,h_mean,h_std,f_mean,f_std,mean_diff,cohens_d,t_stat,t_pval_one,t_pval_two,w_stat,w_pval_one,w_pval_two,sig_t,sig_w,sig_t_bonf,sig_w_bonf
+layerwise_hydra,final,Layerwise Hydra (max),greater,0.640437,0.943372,0.041100,0.071554,0.599337,0.667822,2.111840,0.031939,0.063879,25.000000,0.031490,0.062979,True,True,False,False
+layerwise_hydra,max,Layerwise Hydra (max),greater,0.881300,1.225392,0.111746,0.072560,0.769554,0.631986,1.998514,0.038368,0.076736,40.000000,0.116211,0.232422,True,False,False,False
+layerwise_hydra,auc,Layerwise Hydra (max),greater,0.196086,0.342475,0.034756,0.047332,0.161330,0.485336,1.534767,0.079606,0.159212,37.000000,0.187500,0.375000,False,False,False,False
+headwise_hydra,final,Headwise Hydra (mean pos.),greater,0.152102,0.073278,0.017187,0.007095,0.134914,1.819578,5.754011,0.000137,0.000275,55.000000,0.000977,0.001953,True,True,True,True
+headwise_hydra,max,Headwise Hydra (mean pos.),greater,0.276360,0.111020,0.023556,0.009834,0.252804,2.258445,7.141830,0.000027,0.000054,55.000000,0.000977,0.001953,True,True,True,True
+headwise_hydra,auc,Headwise Hydra (mean pos.),greater,0.115099,0.038548,0.014597,0.005911,0.100502,2.498824,7.901975,0.000012,0.000024,55.000000,0.000977,0.001953,True,True,True,True
+induction,final,Induction head score (max),greater,0.047266,0.009072,0.021871,0.004784,0.025396,2.259283,7.144482,0.000027,0.000054,55.000000,0.000977,0.001953,True,True,True,True
+induction,max,Induction head score (max),greater,0.081619,0.018001,0.040195,0.011340,0.041424,2.126488,6.724544,0.000043,0.000086,55.000000,0.000977,0.001953,True,True,True,True
+induction,auc,Induction head score (max),greater,0.037825,0.004005,0.022355,0.000996,0.015470,4.007167,12.671774,0.000000,0.000000,55.000000,0.000977,0.001953,True,True,True,True
+function_vector,final,Function Vector score,greater,0.796333,0.218314,-0.042714,0.035974,0.839047,3.958296,12.517230,0.000000,0.000001,55.000000,0.000977,0.001953,True,True,True,True
+function_vector,max,Function Vector score,greater,0.937129,0.257957,0.012552,0.006730,0.924577,3.556763,11.247472,0.000001,0.000001,55.000000,0.000977,0.001953,True,True,True,True
+function_vector,auc,Function Vector score,greater,0.542534,0.141306,-0.083152,0.033864,0.625686,4.460011,14.103793,0.000000,0.000000,55.000000,0.000977,0.001953,True,True,True,True

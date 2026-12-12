@@ -1,0 +1,9 @@
+# Versions found in the cluster's base conda env (Python 3.12.2) on 2026-12-11.
+# The original runs (May-Aug 2026) used this env; its torch build may have been
+# updated since.
+torch>=2.6
+numpy>=1.26,<2
+scipy>=1.14
+pandas>=2.2
+matplotlib>=3.9
+scikit-learn>=1.5

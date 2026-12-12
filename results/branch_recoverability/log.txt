@@ -1,0 +1,17 @@
+Training on HierarchicalDGP (5000 steps)...
+Arm A: branch-input ablation -> Z^(0) recoverability...
+  clean acc=1.000 (chance 0.333)  half-collapse k=14.0/16  graceful=True
+  accuracy(k): [1.0, 1.0, 1.0, 0.99, 0.941, 0.945, 0.729, 0.633, 0.488]
+Arm B: is Hydra self-repair supplied by other-branch readers?
+  Hydra heads read 3 distinct branches; mean repair supplied by others=-1.2541
+    head (3, 7) branch 15: drop_single=-1.1583 drop_double=-1.7193 supplied=-0.5609
+    head (2, 6) branch 15: drop_single=-0.6144 drop_double=-1.2753 supplied=-0.6609
+    head (3, 2) branch 5: drop_single=-0.4287 drop_double=-2.2569 supplied=-1.8281
+    head (3, 0) branch 7: drop_single=-0.2903 drop_double=-2.2569 supplied=-1.9665
+
+Wrote recov_results/recoverability_results.json
+
+Interpretation:
+  Arm A graceful degradation  -> Theorem 2's additive branch redundancy holds.
+  Arm B supplied>0 & multi-branch -> Hydra heads ARE the redundant-branch readers,
+        i.e. the self-repair draws on the other branches (Theorem 2 -> Hydra link).

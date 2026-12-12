@@ -1,0 +1,44 @@
+{
+  "hierarchical": {
+    "test_loss": 2.834566593170166,
+    "gradient_cosine": {
+      "pearson_r": 0.5319664868802647,
+      "pearson_p": 9.97362076304853e-05,
+      "spearman_r": 0.5701788357195987,
+      "n": 48,
+      "frac_copy_suppression": 0.2916666666666667,
+      "aggregator_weight_cv": 0.5593148151935272,
+      "note": "pearson_r>0: strict Hydra tracks copy-suppression; cv>>0 indicates value-dependent weighting also contributes"
+    },
+    "mechanism_grounded": {
+      "pearson_r": 0.5319664868802647,
+      "pearson_p": 9.97362076304853e-05,
+      "spearman_r": 0.5701788357195987,
+      "n": 48,
+      "frac_copy_suppression": 0.2916666666666667,
+      "aggregator_weight_cv": 1.119152812100752,
+      "note": "pearson_r>0: strict Hydra tracks copy-suppression; cv>>0 indicates value-dependent weighting also contributes"
+    }
+  },
+  "control_A": {
+    "test_loss": 2.1568806171417236,
+    "gradient_cosine": {
+      "pearson_r": 0.318152293068124,
+      "pearson_p": 0.027543190866708755,
+      "spearman_r": 0.24464213569612017,
+      "n": 48,
+      "frac_copy_suppression": 0.0,
+      "aggregator_weight_cv": 1.0241597099587554,
+      "note": "pearson_r>0: strict Hydra tracks copy-suppression; cv>>0 indicates value-dependent weighting also contributes"
+    },
+    "mechanism_grounded": {
+      "pearson_r": 0.318152293068124,
+      "pearson_p": 0.027543190866708755,
+      "spearman_r": 0.24464213569612017,
+      "n": 48,
+      "frac_copy_suppression": 0.0,
+      "aggregator_weight_cv": 0.19776186634085796,
+      "note": "pearson_r>0: strict Hydra tracks copy-suppression; cv>>0 indicates value-dependent weighting also contributes"
+    }
+  }
+}
