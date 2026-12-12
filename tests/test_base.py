@@ -1,6 +1,6 @@
 # Tests are defined here
-from ukp_project_template import BaseClass
-from ukp_project_template.subpackage import SubPackageClass
+from tmlr2026_hierarchical_latent_structure import BaseClass
+from tmlr2026_hierarchical_latent_structure.subpackage import SubPackageClass
 
 def test_template():
     assert True

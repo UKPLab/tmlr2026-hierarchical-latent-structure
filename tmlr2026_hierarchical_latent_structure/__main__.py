@@ -1,4 +1,4 @@
-"""Entry point for ukp_project_template."""
+"""Entry point for tmlr2026_hierarchical_latent_structure."""
 
 from .cli import main  # pragma: no cover
 
