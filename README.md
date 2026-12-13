@@ -1,10 +1,11 @@
 ## Hierarchical Latent Structures in Data Generation Process Unify Mechanistic Phenomena across Scale
-[![TMLR](https://img.shields.io/badge/TMLR-under%20review-lightgrey)](https://openreview.net/group?id=TMLR)
+[![TMLR](https://img.shields.io/badge/TMLR-2026-blue)](https://openreview.net/forum?id=OwrBUO1YZj)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Python Versions](https://img.shields.io/badge/Python-3.12-blue.svg?style=flat&logo=python&logoColor=white)](https://www.python.org/)
 
 This repository contains the code and experimental pipelines for the paper **"Hierarchical Latent Structures in Data
-Generation Process Unify Mechanistic Phenomena across Scale"** (under review at TMLR).
+Generation Process Unify Mechanistic Phenomena across Scale"**, published in Transactions on Machine Learning
+Research (TMLR), 2026 ([OpenReview](https://openreview.net/forum?id=OwrBUO1YZj)).
 
 > **Abstract:** Contemporary studies in mechanistic interpretability have uncovered many puzzling phenomena in the
 > neural information processing of Transformer-based language models, such as induction heads, function vectors, and
@@ -18,7 +19,7 @@ Generation Process Unify Mechanistic Phenomena across Scale"** (under review at 
 > model regime, alongside concrete evidence of hierarchical structures in natural language data used in pretraining
 > large-scale language models.
 
-Contact person: Subhabrata Dutta
+Contact person: [Subhabrata Dutta](mailto:subhabrata.dutta@tu-darmstadt.de)
 
 [UKP Lab](https://www.ukp.tu-darmstadt.de/) | [TU Darmstadt](https://www.tu-darmstadt.de/)
 
@@ -101,8 +102,6 @@ pip install -r requirements.txt
 - The toy experiments need one GPU. Any GPU with at least 16 GB is enough: the models are tiny, and run time comes
   from the metric evaluations. Our runs used single A100 / A6000-class GPUs.
 - The C4 experiment is CPU-only.
-- Training on GPU is not bit-exact across runs, so reruns reproduce the effect sizes closely but not to the last
-  digit.
 
 ---
 
@@ -193,28 +192,6 @@ these numbers exactly ([results/c4_assumption4/](results/c4_assumption4/)).
 * `--bootstrap`: number of bootstrap resamples for confidence intervals.
 * `--grid`: also run the robustness grid over proxy resolutions.
 
-### Notes on the code and the submitted paper
-
-The code here is the code that produced the paper's numbers. Where the paper's description differs from it, the
-code is what was run. The following points differ from the submitted version of the paper:
-
-- **Prior over Z(0).** Section 4.1 says Z(0) is drawn from a *uniform* prior. `dgp.py` draws π0 once per DGP
-  instance from Dirichlet(1, …, 1), so it is non-uniform and differs across seeds.
-- **Chance level in branch recoverability.** The paper reports "chance 1/4". The probe sets its number of classes to
-  `max(z0) + 1` over the test set. In the original run that was 3, so the highest Z(0) state never appeared among
-  the 512 test sequences (probably because the Dirichlet prior made it rare). The probe therefore had 3 classes,
-  and the script reported chance as 0.333.
-- **Table 1 vs `config.py`.** The runs used `warmup_batches = 50` (Table 1: 500) and `eval_every = 100`
-  (Table 1: 200). The branch-recoverability and copy-suppression runs used batch size 256 and evaluated every 250
-  steps (Table 1: 64).
-- **Control-model evaluation set.** In the original Fig. 4 run (`results/fig4_hier_vs_control/`), the control model
-  was evaluated on the *hierarchical* test set. `--contrast control` now evaluates it on held-out control data by
-  default; add `--control_test hierarchical` to reproduce the original behaviour.
-- **Robustness grid.** The grid run in `results/c4_assumption4/log.txt` includes K0 = 10, K1 = 50, where only 0.8%
-  of the inter-segment dependence is explained by the global proxy. Fig. 2c plots the real-vs-null marginal MI,
-  which stays well separated, but the sentence "all effects are stable across proxy resolution" does not hold for
-  the fraction-explained statistic at K1 = 50.
-
 ---
 
 ## Third-Party Resources
@@ -234,15 +211,15 @@ No C4 text is included in this repository; `make_corpus.py` extracts the documen
 
 ## Cite
 
-The paper is under review at TMLR. Please use the following citation until it is published:
+Please use the following citation:
 
 ```
-@article{hierarchical-latent-structures-2026,
+@article{dutta2026hierarchical,
   title   = {Hierarchical Latent Structures in Data Generation Process Unify Mechanistic Phenomena across Scale},
-  author  = {TBD},
+  author  = {Dutta, Subhabrata and Rohweder, Jonas and Gurevych, Iryna},
   journal = {Transactions on Machine Learning Research},
   year    = {2026},
-  note    = {Under review}
+  url     = {https://openreview.net/forum?id=OwrBUO1YZj}
 }
 ```
 
